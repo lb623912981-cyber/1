@@ -3,33 +3,71 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: "\U0001F1FA\U0001F1F8 US 001 | ⬇️ 100.04MB/s"
-  password: None
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: "\U0001F1FA\U0001F1F8 US 002 | ⬇️ 89.61MB/s"
+- name: "\U0001F1FA\U0001F1F8 US 001 | ⬇️ 99.05MB/s"
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: "\U0001F1FA\U0001F1F8 US 003 | ⬇️ 86.76MB/s"
+- name: "\U0001F1FA\U0001F1F8 US 002 | ⬇️ 90.77MB/s"
   port: 443
-  server: 198.44.135.27
+  server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
+  udp: true
+- ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:81cf:afd6:7564:e1f3:2827/128
+  keepalive: "25"
+  mtu: 1280
+  name: "\U0001F1FA\U0001F1F8 US 003 | ⬇️ 54.45MB/s"
+  persistent-keepalive: "25"
+  port: 864
+  private-key: yNyRSGV2yPsyUjLf8hP/atC7aWDb6GkPRlV9ShD9yX8=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 53
+  - 109
+  - 201
+  server: 8.6.112.113
+  type: wireguard
+  udp: true
+- ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
+  mtu: 1280
+  name: "\U0001F1FA\U0001F1F8 US 004 | ⬇️ 54.22MB/s"
+  port: 3854
+  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  server: 8.6.112.134
+  type: wireguard
+  udp: true
+- ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:81cf:afd6:7564:e1f3:2827/128
+  keepalive: "25"
+  mtu: 1280
+  name: "\U0001F1FA\U0001F1F8 US 005 | ⬇️ 52.19MB/s"
+  persistent-keepalive: "25"
+  port: 7103
+  private-key: QJEpilscgBJU68hsICv40+5eEvOFp0TOb5WqAeu9Gls=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 251
+  - 139
+  - 179
+  server: 8.6.112.196
+  type: wireguard
   udp: true
 - allowed-ips:
   - 0.0.0.0/0
   ip: 172.16.0.2
   mtu: 1280
-  name: "\U0001F1E8\U0001F1E6 CA 001 | ⬇️ 65.33MB/s"
+  name: "\U0001F1E8\U0001F1E6 CA 001 | ⬇️ 49.37MB/s"
   port: 987
   private-key: GJTd46xB/fjfi6vyJmpxUiNrNdjZTW0Qhi7b0PkER1Y=
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
@@ -40,52 +78,36 @@ proxies:
   server: 188.114.97.6
   type: wireguard
   udp: true
-- allowed-ips:
-  - 0.0.0.0/0
-  ip: 172.16.0.2
-  ipv6: 2606:4700:110:81cf:afd6:7564:e1f3:2827
-  mtu: 1280
-  name: "\U0001F1E8\U0001F1E6 CA 002 | ⬇️ 47.82MB/s"
-  port: 2408
-  private-key: iFMujOH5h15t6kCXaJ0VZjCHoCudBdw3jzttAxz100c=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 218
-  - 182
-  - 41
-  server: 188.114.97.82
-  type: wireguard
-  udp: true
-- name: "\U0001F1E8\U0001F1E6 CA 003 | ⬇️ 18.02MB/s"
-  obfs: salamander
-  obfs-password: B50trH7TnbvvBsqf
-  password: capadm0121188a:mF0JwWCUwwH2iVUJLhUfDL20
-  port: 8446
-  server: 66.70.179.198
+- name: "\U0001F1FA\U0001F1F8 US 006 | ⬇️ 29.97MB/s"
+  password: ""
+  port: 443
+  server: 12.202.180.10
   skip-cert-verify: true
-  sni: vpn.local
-  type: hysteria2
-- name: "\U0001F1FA\U0001F1F8 US 004 | ⬇️ 14.36MB/s"
-  password: None
+  tls: true
+  type: http
+  udp: true
+  username: ""
+- name: "\U0001F1FA\U0001F1F8 US 007 | ⬇️ 14.75MB/s"
+  password: "null"
   port: 9002
-  server: 138.199.35.196
+  server: 138.199.35.198
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  username: "null"
+- name: "\U0001F1EC\U0001F1E7 GB 001 | ⬇️ 11.16MB/s"
+  password: None
+  port: 9443
+  server: 84.17.50.129
   skip-cert-verify: true
   sub_tag: P002-260618
   tls: true
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: "\U0001F1FA\U0001F1F8 US 005 | ⬇️ 14.18MB/s"
-  password: "null"
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  sni: 138.199.35.198
-  tls: true
-  type: http
-  udp: true
-  username: "null"
-- name: "\U0001F1EB\U0001F1F7 FR 001 | ⬇️ 10.72MB/s"
+- name: "\U0001F1EB\U0001F1F7 FR 001 | ⬇️ 10.88MB/s"
   password: None
   port: 9443
   server: 138.199.47.247
@@ -95,30 +117,21 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- cipher: aes-256-gcm
-  name: "\U0001F1EE\U0001F1F9 IT 001 | ⬇️ 10.61MB/s"
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.72
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
 proxy-groups:
 - name: 节点选择
   type: select
   proxies:
   - Telegram自动选择
-  - "\U0001F1FA\U0001F1F8 US 001 | ⬇️ 100.04MB/s"
-  - "\U0001F1FA\U0001F1F8 US 002 | ⬇️ 89.61MB/s"
-  - "\U0001F1FA\U0001F1F8 US 003 | ⬇️ 86.76MB/s"
-  - "\U0001F1E8\U0001F1E6 CA 001 | ⬇️ 65.33MB/s"
-  - "\U0001F1E8\U0001F1E6 CA 002 | ⬇️ 47.82MB/s"
-  - "\U0001F1E8\U0001F1E6 CA 003 | ⬇️ 18.02MB/s"
-  - "\U0001F1FA\U0001F1F8 US 004 | ⬇️ 14.36MB/s"
-  - "\U0001F1FA\U0001F1F8 US 005 | ⬇️ 14.18MB/s"
-  - "\U0001F1EB\U0001F1F7 FR 001 | ⬇️ 10.72MB/s"
-  - "\U0001F1EE\U0001F1F9 IT 001 | ⬇️ 10.61MB/s"
+  - "\U0001F1FA\U0001F1F8 US 001 | ⬇️ 99.05MB/s"
+  - "\U0001F1FA\U0001F1F8 US 002 | ⬇️ 90.77MB/s"
+  - "\U0001F1FA\U0001F1F8 US 003 | ⬇️ 54.45MB/s"
+  - "\U0001F1FA\U0001F1F8 US 004 | ⬇️ 54.22MB/s"
+  - "\U0001F1FA\U0001F1F8 US 005 | ⬇️ 52.19MB/s"
+  - "\U0001F1E8\U0001F1E6 CA 001 | ⬇️ 49.37MB/s"
+  - "\U0001F1FA\U0001F1F8 US 006 | ⬇️ 29.97MB/s"
+  - "\U0001F1FA\U0001F1F8 US 007 | ⬇️ 14.75MB/s"
+  - "\U0001F1EC\U0001F1E7 GB 001 | ⬇️ 11.16MB/s"
+  - "\U0001F1EB\U0001F1F7 FR 001 | ⬇️ 10.88MB/s"
 - name: Telegram自动选择
   type: url-test
   url: https://telegram.org
@@ -126,15 +139,15 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - "\U0001F1FA\U0001F1F8 US 001 | ⬇️ 100.04MB/s"
-  - "\U0001F1FA\U0001F1F8 US 002 | ⬇️ 89.61MB/s"
-  - "\U0001F1FA\U0001F1F8 US 003 | ⬇️ 86.76MB/s"
-  - "\U0001F1E8\U0001F1E6 CA 001 | ⬇️ 65.33MB/s"
-  - "\U0001F1E8\U0001F1E6 CA 002 | ⬇️ 47.82MB/s"
-  - "\U0001F1E8\U0001F1E6 CA 003 | ⬇️ 18.02MB/s"
-  - "\U0001F1FA\U0001F1F8 US 004 | ⬇️ 14.36MB/s"
-  - "\U0001F1FA\U0001F1F8 US 005 | ⬇️ 14.18MB/s"
-  - "\U0001F1EB\U0001F1F7 FR 001 | ⬇️ 10.72MB/s"
-  - "\U0001F1EE\U0001F1F9 IT 001 | ⬇️ 10.61MB/s"
+  - "\U0001F1FA\U0001F1F8 US 001 | ⬇️ 99.05MB/s"
+  - "\U0001F1FA\U0001F1F8 US 002 | ⬇️ 90.77MB/s"
+  - "\U0001F1FA\U0001F1F8 US 003 | ⬇️ 54.45MB/s"
+  - "\U0001F1FA\U0001F1F8 US 004 | ⬇️ 54.22MB/s"
+  - "\U0001F1FA\U0001F1F8 US 005 | ⬇️ 52.19MB/s"
+  - "\U0001F1E8\U0001F1E6 CA 001 | ⬇️ 49.37MB/s"
+  - "\U0001F1FA\U0001F1F8 US 006 | ⬇️ 29.97MB/s"
+  - "\U0001F1FA\U0001F1F8 US 007 | ⬇️ 14.75MB/s"
+  - "\U0001F1EC\U0001F1E7 GB 001 | ⬇️ 11.16MB/s"
+  - "\U0001F1EB\U0001F1F7 FR 001 | ⬇️ 10.88MB/s"
 rules:
 - MATCH,节点选择
