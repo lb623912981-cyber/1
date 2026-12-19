@@ -3,117 +3,116 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: "\U0001F1FA\U0001F1F8 US 001 | ⬇️ 37.32MB/s"
+- alterId: 0
+  cipher: auto
+  name: "\U0001F1FA\U0001F1F8 US 001 | ⬇️ 33.06MB/s"
+  network: tcp
+  port: 1270
+  server: 76.9.109.26
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: "\U0001F1FA\U0001F1F8 US 002 | ⬇️ 32.73MB/s"
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.81
+  type: ss
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: "\U0001F1FA\U0001F1F8 US 003 | ⬇️ 32.51MB/s"
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 76.9.109.25
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: "\U0001F1FA\U0001F1F8 US 004 | ⬇️ 32.38MB/s"
+  network: tcp
+  port: 1270
+  server: 76.9.109.71
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: "\U0001F1FA\U0001F1F8 US 005 | ⬇️ 30.20MB/s"
+  port: 11371
+  server: 76.9.109.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: "\U0001F1FA\U0001F1F8 US 006 | ⬇️ 30.11MB/s"
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.72
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: "\U0001F1FA\U0001F1F8 US 007 | ⬇️ 29.38MB/s"
+  port: 1270
+  server: 76.9.109.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: "\U0001F1FA\U0001F1F8 US 008 | ⬇️ 26.01MB/s"
+  port: 1270
+  server: 158.173.4.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: "\U0001F1FA\U0001F1F8 US 009 | ⬇️ 25.21MB/s"
   password: "null"
   port: 9002
-  server: 138.199.35.206
+  server: 138.199.35.202
   skip-cert-verify: true
+  sni: 138.199.35.202
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: "null"
-- name: "\U0001F1FA\U0001F1F8 US 002 | ⬇️ 36.51MB/s"
+- name: "\U0001F1FA\U0001F1F8 US 010 | ⬇️ 24.46MB/s"
   port: 9002
-  server: 138.199.35.195
+  server: 138.199.35.220
   skip-cert-verify: true
-  sni: 138.199.35.195
+  sni: 138.199.35.220
   tls: true
   type: http
-- alterId: 0
-  cipher: auto
-  name: "\U0001F1FA\U0001F1F8 US 003 | ⬇️ 36.04MB/s"
-  network: tcp
-  port: 11371
-  server: 173.232.182.123
-  servername: ""
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- auth: 3961105zqt
-  name: "\U0001F1FA\U0001F1F8 US 004 | ⬇️ 33.81MB/s"
-  password: 3961105zqt
-  port: 10443
-  server: 170.9.48.119
-  skip-cert-verify: true
-  sni: hysteria2-server
-  type: hysteria2
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: "\U0001F1FA\U0001F1F8 US 005 | ⬇️ 31.91MB/s"
-  network: tcp
-  port: 11371
-  server: 173.232.182.168
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: "\U0001F1FA\U0001F1F8 US 006 | ⬇️ 31.28MB/s"
-  password: ""
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: ""
-  x-toolall-mihomo: true
-- name: "\U0001F1FA\U0001F1F8 US 007 | ⬇️ 21.95MB/s"
-  password: None
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: "\U0001F1FA\U0001F1F8 US 008 | ⬇️ 19.68MB/s"
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: "\U0001F1E8\U0001F1E6 CA 001 | ⬇️ 15.34MB/s"
-  network: tcp
-  port: 1270
-  server: 178.93.212.71
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: "\U0001F1FA\U0001F1F8 US 009 | ⬇️ 15.27MB/s"
-  port: 9443
-  server: 149.102.227.91
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
 proxy-groups:
 - name: 节点选择
   type: select
   proxies:
   - Telegram自动选择
-  - "\U0001F1FA\U0001F1F8 US 001 | ⬇️ 37.32MB/s"
-  - "\U0001F1FA\U0001F1F8 US 002 | ⬇️ 36.51MB/s"
-  - "\U0001F1FA\U0001F1F8 US 003 | ⬇️ 36.04MB/s"
-  - "\U0001F1FA\U0001F1F8 US 004 | ⬇️ 33.81MB/s"
-  - "\U0001F1FA\U0001F1F8 US 005 | ⬇️ 31.91MB/s"
-  - "\U0001F1FA\U0001F1F8 US 006 | ⬇️ 31.28MB/s"
-  - "\U0001F1FA\U0001F1F8 US 007 | ⬇️ 21.95MB/s"
-  - "\U0001F1FA\U0001F1F8 US 008 | ⬇️ 19.68MB/s"
-  - "\U0001F1E8\U0001F1E6 CA 001 | ⬇️ 15.34MB/s"
-  - "\U0001F1FA\U0001F1F8 US 009 | ⬇️ 15.27MB/s"
+  - "\U0001F1FA\U0001F1F8 US 001 | ⬇️ 33.06MB/s"
+  - "\U0001F1FA\U0001F1F8 US 002 | ⬇️ 32.73MB/s"
+  - "\U0001F1FA\U0001F1F8 US 003 | ⬇️ 32.51MB/s"
+  - "\U0001F1FA\U0001F1F8 US 004 | ⬇️ 32.38MB/s"
+  - "\U0001F1FA\U0001F1F8 US 005 | ⬇️ 30.20MB/s"
+  - "\U0001F1FA\U0001F1F8 US 006 | ⬇️ 30.11MB/s"
+  - "\U0001F1FA\U0001F1F8 US 007 | ⬇️ 29.38MB/s"
+  - "\U0001F1FA\U0001F1F8 US 008 | ⬇️ 26.01MB/s"
+  - "\U0001F1FA\U0001F1F8 US 009 | ⬇️ 25.21MB/s"
+  - "\U0001F1FA\U0001F1F8 US 010 | ⬇️ 24.46MB/s"
 - name: Telegram自动选择
   type: url-test
   url: https://telegram.org
@@ -121,15 +120,15 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - "\U0001F1FA\U0001F1F8 US 001 | ⬇️ 37.32MB/s"
-  - "\U0001F1FA\U0001F1F8 US 002 | ⬇️ 36.51MB/s"
-  - "\U0001F1FA\U0001F1F8 US 003 | ⬇️ 36.04MB/s"
-  - "\U0001F1FA\U0001F1F8 US 004 | ⬇️ 33.81MB/s"
-  - "\U0001F1FA\U0001F1F8 US 005 | ⬇️ 31.91MB/s"
-  - "\U0001F1FA\U0001F1F8 US 006 | ⬇️ 31.28MB/s"
-  - "\U0001F1FA\U0001F1F8 US 007 | ⬇️ 21.95MB/s"
-  - "\U0001F1FA\U0001F1F8 US 008 | ⬇️ 19.68MB/s"
-  - "\U0001F1E8\U0001F1E6 CA 001 | ⬇️ 15.34MB/s"
-  - "\U0001F1FA\U0001F1F8 US 009 | ⬇️ 15.27MB/s"
+  - "\U0001F1FA\U0001F1F8 US 001 | ⬇️ 33.06MB/s"
+  - "\U0001F1FA\U0001F1F8 US 002 | ⬇️ 32.73MB/s"
+  - "\U0001F1FA\U0001F1F8 US 003 | ⬇️ 32.51MB/s"
+  - "\U0001F1FA\U0001F1F8 US 004 | ⬇️ 32.38MB/s"
+  - "\U0001F1FA\U0001F1F8 US 005 | ⬇️ 30.20MB/s"
+  - "\U0001F1FA\U0001F1F8 US 006 | ⬇️ 30.11MB/s"
+  - "\U0001F1FA\U0001F1F8 US 007 | ⬇️ 29.38MB/s"
+  - "\U0001F1FA\U0001F1F8 US 008 | ⬇️ 26.01MB/s"
+  - "\U0001F1FA\U0001F1F8 US 009 | ⬇️ 25.21MB/s"
+  - "\U0001F1FA\U0001F1F8 US 010 | ⬇️ 24.46MB/s"
 rules:
 - MATCH,节点选择
