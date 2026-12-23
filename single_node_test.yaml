@@ -3,7 +3,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: "\U0001F1FA\U0001F1F8 US 001 | ⬇️ 157.46MB/s"
+- name: "\U0001F1FA\U0001F1F8 US 001 | ⬇️ 121.21MB/s"
   password: None
   port: 443
   server: 172.64.68.89
@@ -11,33 +11,67 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: "\U0001F1FA\U0001F1F8 US 002 | ⬇️ 113.38MB/s"
+- name: "\U0001F1FA\U0001F1F8 US 002 | ⬇️ 110.96MB/s"
+  password: "null"
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: "\U0001F1FA\U0001F1F8 US 003 | ⬇️ 14.62MB/s"
-  password: None
+  username: "null"
+- alterId: 0
+  cipher: auto
+  name: "\U0001F1FA\U0001F1F8 US 003 | ⬇️ 39.73MB/s"
+  port: 11371
+  server: 40.27.216.51
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: "\U0001F1FA\U0001F1F8 US 004 | ⬇️ 18.98MB/s"
+  password: freeuser1
+  port: 9251
+  server: dl1-us.freeconnect.link
+  sni: dl1-us.freeconnect.link
+  sub_tag: noCache
+  tls: true
+  type: http
+  username: freeuser1
+- name: "\U0001F1FA\U0001F1F8 US 005 | ⬇️ 15.33MB/s"
   port: 9002
-  server: 138.199.35.211
+  server: 138.199.35.196
+  skip-cert-verify: true
+  sni: 138.199.35.196
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: "\U0001F1FA\U0001F1F8 US 006 | ⬇️ 15.04MB/s"
+  password: "null"
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  sni: 138.199.35.217
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: "null"
+  x-toolall-mihomo: true
+- name: "\U0001F1FA\U0001F1F8 US 007 | ⬇️ 15.01MB/s"
+  password: "null"
+  port: 9002
+  server: 138.199.35.220
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: "null"
-- name: "\U0001F1FA\U0001F1F8 US 004 | ⬇️ 14.58MB/s"
-  password: None
-  port: 9002
-  server: 138.199.35.210
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-- name: "\U0001F1FA\U0001F1F8 US 005 | ⬇️ 14.40MB/s"
+- name: "\U0001F1FA\U0001F1F8 US 008 | ⬇️ 14.93MB/s"
   password: ""
   port: 9002
   server: 138.199.35.203
@@ -46,46 +80,21 @@ proxies:
   type: http
   udp: true
   username: ""
-- name: "\U0001F1FA\U0001F1F8 US 006 | ⬇️ 14.27MB/s"
+- name: "\U0001F1FA\U0001F1F8 US 009 | ⬇️ 14.93MB/s"
+  password: "null"
   port: 9002
   server: 138.199.35.198
   skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: "\U0001F1FA\U0001F1F8 US 007 | ⬇️ 14.26MB/s"
-  password: "null"
-  port: 9002
-  server: 138.199.35.207
-  skip-cert-verify: true
+  sni: 138.199.35.198
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: "null"
-- name: "\U0001F1FA\U0001F1F8 US 008 | ⬇️ 14.26MB/s"
+- name: "\U0001F1FA\U0001F1F8 US 010 | ⬇️ 14.85MB/s"
+  password: "null"
   port: 9002
-  server: 138.199.35.213
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: "\U0001F1FA\U0001F1F8 US 009 | ⬇️ 14.26MB/s"
-  password: ""
-  port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ""
-  x-toolall-mihomo: true
-- name: "\U0001F1FA\U0001F1F8 US 010 | ⬇️ 14.23MB/s"
-  password: None
-  port: 9002
-  server: 138.199.35.216
+  server: 138.199.35.207
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
@@ -97,16 +106,16 @@ proxy-groups:
   type: select
   proxies:
   - Telegram自动选择
-  - "\U0001F1FA\U0001F1F8 US 001 | ⬇️ 157.46MB/s"
-  - "\U0001F1FA\U0001F1F8 US 002 | ⬇️ 113.38MB/s"
-  - "\U0001F1FA\U0001F1F8 US 003 | ⬇️ 14.62MB/s"
-  - "\U0001F1FA\U0001F1F8 US 004 | ⬇️ 14.58MB/s"
-  - "\U0001F1FA\U0001F1F8 US 005 | ⬇️ 14.40MB/s"
-  - "\U0001F1FA\U0001F1F8 US 006 | ⬇️ 14.27MB/s"
-  - "\U0001F1FA\U0001F1F8 US 007 | ⬇️ 14.26MB/s"
-  - "\U0001F1FA\U0001F1F8 US 008 | ⬇️ 14.26MB/s"
-  - "\U0001F1FA\U0001F1F8 US 009 | ⬇️ 14.26MB/s"
-  - "\U0001F1FA\U0001F1F8 US 010 | ⬇️ 14.23MB/s"
+  - "\U0001F1FA\U0001F1F8 US 001 | ⬇️ 121.21MB/s"
+  - "\U0001F1FA\U0001F1F8 US 002 | ⬇️ 110.96MB/s"
+  - "\U0001F1FA\U0001F1F8 US 003 | ⬇️ 39.73MB/s"
+  - "\U0001F1FA\U0001F1F8 US 004 | ⬇️ 18.98MB/s"
+  - "\U0001F1FA\U0001F1F8 US 005 | ⬇️ 15.33MB/s"
+  - "\U0001F1FA\U0001F1F8 US 006 | ⬇️ 15.04MB/s"
+  - "\U0001F1FA\U0001F1F8 US 007 | ⬇️ 15.01MB/s"
+  - "\U0001F1FA\U0001F1F8 US 008 | ⬇️ 14.93MB/s"
+  - "\U0001F1FA\U0001F1F8 US 009 | ⬇️ 14.93MB/s"
+  - "\U0001F1FA\U0001F1F8 US 010 | ⬇️ 14.85MB/s"
 - name: Telegram自动选择
   type: url-test
   url: https://telegram.org
@@ -114,15 +123,15 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - "\U0001F1FA\U0001F1F8 US 001 | ⬇️ 157.46MB/s"
-  - "\U0001F1FA\U0001F1F8 US 002 | ⬇️ 113.38MB/s"
-  - "\U0001F1FA\U0001F1F8 US 003 | ⬇️ 14.62MB/s"
-  - "\U0001F1FA\U0001F1F8 US 004 | ⬇️ 14.58MB/s"
-  - "\U0001F1FA\U0001F1F8 US 005 | ⬇️ 14.40MB/s"
-  - "\U0001F1FA\U0001F1F8 US 006 | ⬇️ 14.27MB/s"
-  - "\U0001F1FA\U0001F1F8 US 007 | ⬇️ 14.26MB/s"
-  - "\U0001F1FA\U0001F1F8 US 008 | ⬇️ 14.26MB/s"
-  - "\U0001F1FA\U0001F1F8 US 009 | ⬇️ 14.26MB/s"
-  - "\U0001F1FA\U0001F1F8 US 010 | ⬇️ 14.23MB/s"
+  - "\U0001F1FA\U0001F1F8 US 001 | ⬇️ 121.21MB/s"
+  - "\U0001F1FA\U0001F1F8 US 002 | ⬇️ 110.96MB/s"
+  - "\U0001F1FA\U0001F1F8 US 003 | ⬇️ 39.73MB/s"
+  - "\U0001F1FA\U0001F1F8 US 004 | ⬇️ 18.98MB/s"
+  - "\U0001F1FA\U0001F1F8 US 005 | ⬇️ 15.33MB/s"
+  - "\U0001F1FA\U0001F1F8 US 006 | ⬇️ 15.04MB/s"
+  - "\U0001F1FA\U0001F1F8 US 007 | ⬇️ 15.01MB/s"
+  - "\U0001F1FA\U0001F1F8 US 008 | ⬇️ 14.93MB/s"
+  - "\U0001F1FA\U0001F1F8 US 009 | ⬇️ 14.93MB/s"
+  - "\U0001F1FA\U0001F1F8 US 010 | ⬇️ 14.85MB/s"
 rules:
 - MATCH,节点选择
