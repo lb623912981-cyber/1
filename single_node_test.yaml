@@ -3,17 +3,65 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: "\U0001F1FA\U0001F1F8 US 001 | ⬇️ 62.00MB/s"
+- name: "\U0001F1FA\U0001F1F8 US|44.8|M1808ms|138.199.35.196|YT|http"
   port: 9002
-  server: 138.199.35.195
+  server: 138.199.35.196
   skip-cert-verify: true
-  sni: 138.199.35.195
+  tls: true
+  type: http
+  udp: true
+- name: "\U0001F1FA\U0001F1F8 US|45|M1621ms|138.199.35.201|YT|http"
+  password: None
+  port: 9002
+  server: 138.199.35.201
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: "null"
+- name: "\U0001F1FA\U0001F1F8 US|45|M1225ms|138.199.35.207|YT|http"
+  password: "null"
+  port: 9002
+  server: 138.199.35.207
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: "null"
+- name: "\U0001F1FA\U0001F1F8 US|45|M1429ms|138.199.35.198|YT|http"
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  sni: 138.199.35.198
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
-- name: "\U0001F1FA\U0001F1F8 US 002 | ⬇️ 61.34MB/s"
+- name: "\U0001F1FA\U0001F1F8 US|45|M1277ms|138.199.35.217|YT|http"
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: "\U0001F1FA\U0001F1F8 US|45|M1249ms|138.199.35.211|YT|http"
+  password: None
+  port: 9002
+  server: 138.199.35.211
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: "null"
+- name: "\U0001F1FA\U0001F1F8 US|45|M1795ms|138.199.35.210|YT|http"
+  password: None
+  port: 9002
+  server: 138.199.35.210
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: "\U0001F1FA\U0001F1F8 US|45|M1615ms|138.199.35.206|YT|http"
   password: None
   port: 9002
   server: 138.199.35.206
@@ -24,86 +72,39 @@ proxies:
   type: http
   udp: true
   username: "null"
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: "20"
-  name: "\U0001F1FA\U0001F1F8 US 003 | ⬇️ 1.80MB/s"
-  password: dongtaiwang.com
-  port: 25674
-  server: 137.175.82.41
-  servername: bing.com
+- name: "\U0001F1FA\U0001F1F8 US|45|M1401ms|138.199.35.202|YT|http"
+  password: "null"
+  port: 9002
+  server: 138.199.35.202
   skip-cert-verify: true
-  sni: bing.com
+  sni: 138.199.35.202
+  sub_tag: R002-260618
   tls: true
-  type: hysteria
-  up: "20"
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 50
-  name: "\U0001F1FA\U0001F1F8 US 004 | ⬇️ 1.52MB/s"
-  port: 25673
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  type: hysteria
+  type: http
   udp: true
-  up: 10
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: "55"
-  name: "\U0001F1FA\U0001F1F8 US 005 | ⬇️ 1.47MB/s"
-  password: dongtaiwang.com
-  port: 45678
-  server: 137.175.82.41
-  servername: bing.com
+  username: "null"
+- name: "\U0001F1FA\U0001F1F8 US|45|M1349ms|138.199.35.197|YT|http"
+  port: 9002
+  server: 138.199.35.197
   skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  udp: true
-  up: "11"
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: "55"
-  name: "\U0001F1FA\U0001F1F8 US 006 | ⬇️ 0.51MB/s"
-  password: dongtaiwang.com
-  port: 20022
-  server: 137.175.82.41
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
   tls: true
-  type: hysteria
-  up: "11"
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 20 Mbps
-  name: "\U0001F1FA\U0001F1F8 US 007 | ⬇️ 0.31MB/s"
-  port: 20022
-  protocol: udp
-  server: 137.175.82.43
-  skip-cert-verify: true
-  type: hysteria
-  up: 20 Mbps
+  type: http
+  udp: true
 proxy-groups:
 - name: 节点选择
   type: select
   proxies:
   - Telegram自动选择
-  - "\U0001F1FA\U0001F1F8 US 001 | ⬇️ 62.00MB/s"
-  - "\U0001F1FA\U0001F1F8 US 002 | ⬇️ 61.34MB/s"
-  - "\U0001F1FA\U0001F1F8 US 003 | ⬇️ 1.80MB/s"
-  - "\U0001F1FA\U0001F1F8 US 004 | ⬇️ 1.52MB/s"
-  - "\U0001F1FA\U0001F1F8 US 005 | ⬇️ 1.47MB/s"
-  - "\U0001F1FA\U0001F1F8 US 006 | ⬇️ 0.51MB/s"
-  - "\U0001F1FA\U0001F1F8 US 007 | ⬇️ 0.31MB/s"
+  - "\U0001F1FA\U0001F1F8 US|44.8|M1808ms|138.199.35.196|YT|http"
+  - "\U0001F1FA\U0001F1F8 US|45|M1621ms|138.199.35.201|YT|http"
+  - "\U0001F1FA\U0001F1F8 US|45|M1225ms|138.199.35.207|YT|http"
+  - "\U0001F1FA\U0001F1F8 US|45|M1429ms|138.199.35.198|YT|http"
+  - "\U0001F1FA\U0001F1F8 US|45|M1277ms|138.199.35.217|YT|http"
+  - "\U0001F1FA\U0001F1F8 US|45|M1249ms|138.199.35.211|YT|http"
+  - "\U0001F1FA\U0001F1F8 US|45|M1795ms|138.199.35.210|YT|http"
+  - "\U0001F1FA\U0001F1F8 US|45|M1615ms|138.199.35.206|YT|http"
+  - "\U0001F1FA\U0001F1F8 US|45|M1401ms|138.199.35.202|YT|http"
+  - "\U0001F1FA\U0001F1F8 US|45|M1349ms|138.199.35.197|YT|http"
 - name: Telegram自动选择
   type: url-test
   url: https://telegram.org
@@ -111,12 +112,15 @@ proxy-groups:
   tolerance: 100
   lazy: false
   proxies:
-  - "\U0001F1FA\U0001F1F8 US 001 | ⬇️ 62.00MB/s"
-  - "\U0001F1FA\U0001F1F8 US 002 | ⬇️ 61.34MB/s"
-  - "\U0001F1FA\U0001F1F8 US 003 | ⬇️ 1.80MB/s"
-  - "\U0001F1FA\U0001F1F8 US 004 | ⬇️ 1.52MB/s"
-  - "\U0001F1FA\U0001F1F8 US 005 | ⬇️ 1.47MB/s"
-  - "\U0001F1FA\U0001F1F8 US 006 | ⬇️ 0.51MB/s"
-  - "\U0001F1FA\U0001F1F8 US 007 | ⬇️ 0.31MB/s"
+  - "\U0001F1FA\U0001F1F8 US|44.8|M1808ms|138.199.35.196|YT|http"
+  - "\U0001F1FA\U0001F1F8 US|45|M1621ms|138.199.35.201|YT|http"
+  - "\U0001F1FA\U0001F1F8 US|45|M1225ms|138.199.35.207|YT|http"
+  - "\U0001F1FA\U0001F1F8 US|45|M1429ms|138.199.35.198|YT|http"
+  - "\U0001F1FA\U0001F1F8 US|45|M1277ms|138.199.35.217|YT|http"
+  - "\U0001F1FA\U0001F1F8 US|45|M1249ms|138.199.35.211|YT|http"
+  - "\U0001F1FA\U0001F1F8 US|45|M1795ms|138.199.35.210|YT|http"
+  - "\U0001F1FA\U0001F1F8 US|45|M1615ms|138.199.35.206|YT|http"
+  - "\U0001F1FA\U0001F1F8 US|45|M1401ms|138.199.35.202|YT|http"
+  - "\U0001F1FA\U0001F1F8 US|45|M1349ms|138.199.35.197|YT|http"
 rules:
 - MATCH,节点选择
